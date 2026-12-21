@@ -1,11 +1,19 @@
 {
- "syncedAt": "2026-12-21T18:56:59.841Z",
+ "syncedAt": "2026-12-21T19:07:50.130Z",
  "dailyGoal": 2,
  "timezone": "America/Los_Angeles",
  "friends": [
   {
-   "name": "Lee (demo)",
-   "leetcode": "lee215"
+   "name": "Ashna",
+   "leetcode": "ashna2005"
+  },
+  {
+   "name": "Jhanvi",
+   "leetcode": "Jhanvi_AI"
+  },
+  {
+   "name": "Aneesh",
+   "leetcode": "aneesh_pradhan"
   }
  ],
  "users": {
@@ -196,6 +204,193 @@
     "Easy": 129,
     "Medium": 436,
     "Hard": 158
+   },
+   "error": null
+  },
+  "ashna2005": {
+   "solves": [
+    {
+     "id": "2016917478",
+     "title": "Find the Index of the First Occurrence in a String",
+     "titleSlug": "find-the-index-of-the-first-occurrence-in-a-string",
+     "timestamp": 1780116868
+    }
+   ],
+   "trackingSince": 1780116868,
+   "calendar": {
+    "1770076800": 1,
+    "1773619200": 1,
+    "1780099200": 1
+   },
+   "lcStreak": 1,
+   "totalActiveDays": 3,
+   "totals": {
+    "All": 1,
+    "Easy": 1,
+    "Medium": 0,
+    "Hard": 0
+   },
+   "error": null
+  },
+  "jhanvi_ai": {
+   "solves": [],
+   "trackingSince": 1797880068,
+   "calendar": {},
+   "lcStreak": 0,
+   "totalActiveDays": 0,
+   "totals": {
+    "All": 0,
+    "Easy": 0,
+    "Medium": 0,
+    "Hard": 0
+   },
+   "error": null
+  },
+  "aneesh_pradhan": {
+   "solves": [
+    {
+     "id": "2220235819",
+     "title": "Find the Maximum Achievable Number",
+     "titleSlug": "find-the-maximum-achievable-number",
+     "timestamp": 1797659316
+    },
+    {
+     "id": "2220233261",
+     "title": "Add Two Integers",
+     "titleSlug": "add-two-integers",
+     "timestamp": 1797659082
+    },
+    {
+     "id": "2151251850",
+     "title": "Sqrt(x)",
+     "titleSlug": "sqrtx",
+     "timestamp": 1790187463
+    },
+    {
+     "id": "2145222909",
+     "title": "Check if Binary String Has at Most One Segment of Ones",
+     "titleSlug": "check-if-binary-string-has-at-most-one-segment-of-ones",
+     "timestamp": 1789689932
+    },
+    {
+     "id": "2145221297",
+     "title": "Contains Duplicate",
+     "titleSlug": "contains-duplicate",
+     "timestamp": 1789689542
+    },
+    {
+     "id": "2145219875",
+     "title": "Single Number",
+     "titleSlug": "single-number",
+     "timestamp": 1789689191
+    },
+    {
+     "id": "2145216757",
+     "title": "Number of Arithmetic Triplets",
+     "titleSlug": "number-of-arithmetic-triplets",
+     "timestamp": 1789688468
+    },
+    {
+     "id": "2145214104",
+     "title": "Single Number",
+     "titleSlug": "single-number",
+     "timestamp": 1789687802
+    },
+    {
+     "id": "2145212284",
+     "title": "Number of Arithmetic Triplets",
+     "titleSlug": "number-of-arithmetic-triplets",
+     "timestamp": 1789687355
+    },
+    {
+     "id": "2144222771",
+     "title": "Search Insert Position",
+     "titleSlug": "search-insert-position",
+     "timestamp": 1789612800
+    },
+    {
+     "id": "2114591390",
+     "title": "Two Sum",
+     "titleSlug": "two-sum",
+     "timestamp": 1787284028
+    },
+    {
+     "id": "2070599853",
+     "title": "Best Time to Buy and Sell Stock",
+     "titleSlug": "best-time-to-buy-and-sell-stock",
+     "timestamp": 1784262644
+    },
+    {
+     "id": "2070596621",
+     "title": "Valid Anagram",
+     "titleSlug": "valid-anagram",
+     "timestamp": 1784262477
+    },
+    {
+     "id": "2070591407",
+     "title": "Contains Duplicate",
+     "titleSlug": "contains-duplicate",
+     "timestamp": 1784262209
+    },
+    {
+     "id": "2014101587",
+     "title": "Merge Two Sorted Lists",
+     "titleSlug": "merge-two-sorted-lists",
+     "timestamp": 1779850674
+    },
+    {
+     "id": "2008822878",
+     "title": "Valid Parentheses",
+     "titleSlug": "valid-parentheses",
+     "timestamp": 1779349055
+    },
+    {
+     "id": "2008786009",
+     "title": "Two Sum",
+     "titleSlug": "two-sum",
+     "timestamp": 1779345727
+    },
+    {
+     "id": "1923912295",
+     "title": "Best Time to Buy and Sell Stock",
+     "titleSlug": "best-time-to-buy-and-sell-stock",
+     "timestamp": 1771474179
+    },
+    {
+     "id": "1921675946",
+     "title": "Merge Two Sorted Lists",
+     "titleSlug": "merge-two-sorted-lists",
+     "timestamp": 1771299774
+    },
+    {
+     "id": "1920682910",
+     "title": "Valid Anagram",
+     "titleSlug": "valid-anagram",
+     "timestamp": 1771220333
+    }
+   ],
+   "trackingSince": 1771220333,
+   "calendar": {
+    "1770163200": 5,
+    "1771200000": 2,
+    "1771286400": 1,
+    "1771459200": 2,
+    "1779321600": 5,
+    "1779840000": 2,
+    "1784246400": 3,
+    "1787270400": 2,
+    "1789603200": 14,
+    "1789689600": 2,
+    "1790121600": 2,
+    "1797638400": 3
+   },
+   "lcStreak": 2,
+   "totalActiveDays": 12,
+   "totals": {
+    "All": 14,
+    "Easy": 14,
+    "Medium": 0,
+    "Hard": 0
    },
    "error": null
   }
