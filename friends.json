@@ -2,6 +2,8 @@
   "dailyGoal": 2,
   "timezone": "America/Los_Angeles",
   "friends": [
-    { "name": "Lee (demo)", "leetcode": "lee215" }
+    { "name": "Ashna", "leetcode": "ashna2005" },
+    { "name": "Jhanvi", "leetcode": "Jhanvi_AI" },
+    { "name": "Aneesh", "leetcode": "aneesh_pradhan" }
   ]
 }
