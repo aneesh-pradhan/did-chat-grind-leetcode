@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-21T19:07:50.130Z",
+ "syncedAt": "2026-12-21T20:02:22.461Z",
  "dailyGoal": 2,
  "timezone": "America/Los_Angeles",
  "friends": [
@@ -14,6 +14,10 @@
   {
    "name": "Aneesh",
    "leetcode": "aneesh_pradhan"
+  },
+  {
+   "name": "Guia",
+   "leetcode": "guiaimnida"
   }
  ],
  "users": {
@@ -389,6 +393,49 @@
    "totals": {
     "All": 14,
     "Easy": 14,
+    "Medium": 0,
+    "Hard": 0
+   },
+   "error": null
+  },
+  "guiaimnida": {
+   "solves": [
+    {
+     "id": "2220473863",
+     "title": "Convert the Temperature",
+     "titleSlug": "convert-the-temperature",
+     "timestamp": 1797685336
+    },
+    {
+     "id": "2220241936",
+     "title": "Add Two Integers",
+     "titleSlug": "add-two-integers",
+     "timestamp": 1797659869
+    },
+    {
+     "id": "2131130197",
+     "title": "Palindrome Number",
+     "titleSlug": "palindrome-number",
+     "timestamp": 1788554760
+    },
+    {
+     "id": "2131115023",
+     "title": "Two Sum",
+     "titleSlug": "two-sum",
+     "timestamp": 1788552898
+    }
+   ],
+   "trackingSince": 1788552898,
+   "calendar": {
+    "1788480000": 8,
+    "1789084800": 4,
+    "1797638400": 2
+   },
+   "lcStreak": 1,
+   "totalActiveDays": 3,
+   "totals": {
+    "All": 4,
+    "Easy": 4,
     "Medium": 0,
     "Hard": 0
    },
