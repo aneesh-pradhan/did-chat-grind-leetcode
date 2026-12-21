@@ -1,0 +1,203 @@
+{
+ "syncedAt": "2026-12-21T18:56:59.841Z",
+ "dailyGoal": 2,
+ "timezone": "America/Los_Angeles",
+ "friends": [
+  {
+   "name": "Lee (demo)",
+   "leetcode": "lee215"
+  }
+ ],
+ "users": {
+  "lee215": {
+   "solves": [
+    {
+     "id": "2221509021",
+     "title": "Maximum Score With Switching and Decay Penalties I",
+     "titleSlug": "maximum-score-with-switching-and-decay-penalties-i",
+     "timestamp": 1797820895
+    },
+    {
+     "id": "2220942746",
+     "title": "Count Good Arrays",
+     "titleSlug": "count-good-arrays",
+     "timestamp": 1797739472
+    },
+    {
+     "id": "2220942409",
+     "title": "Sum of Subarray Extremum Ratios III",
+     "titleSlug": "sum-of-subarray-extremum-ratios-iii",
+     "timestamp": 1797739423
+    },
+    {
+     "id": "2220643339",
+     "title": "Maximum Score With Switching and Decay Penalties I",
+     "titleSlug": "maximum-score-with-switching-and-decay-penalties-i",
+     "timestamp": 1797696322
+    },
+    {
+     "id": "2220642901",
+     "title": "Count Subarrays With Exactly Two Equal Endpoints",
+     "titleSlug": "count-subarrays-with-exactly-two-equal-endpoints",
+     "timestamp": 1797696284
+    },
+    {
+     "id": "2215876153",
+     "title": "Smallest Balanced Split Queries",
+     "titleSlug": "smallest-balanced-split-queries",
+     "timestamp": 1797134978
+    },
+    {
+     "id": "2215874753",
+     "title": "Longest Subsequence With Prime Differences II",
+     "titleSlug": "longest-subsequence-with-prime-differences-ii",
+     "timestamp": 1797134812
+    },
+    {
+     "id": "2215873967",
+     "title": "Longest Subsequence With Prime Differences I",
+     "titleSlug": "longest-subsequence-with-prime-differences-i",
+     "timestamp": 1797134716
+    },
+    {
+     "id": "2210886503",
+     "title": "K-Step Array Simulation",
+     "titleSlug": "k-step-array-simulation",
+     "timestamp": 1796572804
+    },
+    {
+     "id": "2210511164",
+     "title": "Sort Array Using Prefix Reversals II",
+     "titleSlug": "sort-array-using-prefix-reversals-ii",
+     "timestamp": 1796529965
+    },
+    {
+     "id": "2210510343",
+     "title": "Minimum Operations to Make Array Palindromic",
+     "titleSlug": "minimum-operations-to-make-array-palindromic",
+     "timestamp": 1796529862
+    },
+    {
+     "id": "2210182321",
+     "title": "Longest Mirror Subsequence",
+     "titleSlug": "longest-mirror-subsequence",
+     "timestamp": 1796486730
+    },
+    {
+     "id": "2210181583",
+     "title": "Valid Prefix Sum Rearrangement",
+     "titleSlug": "valid-prefix-sum-rearrangement",
+     "timestamp": 1796486668
+    },
+    {
+     "id": "2210180794",
+     "title": "Decrypt the Message",
+     "titleSlug": "decrypt-the-message",
+     "timestamp": 1796486600
+    },
+    {
+     "id": "2210180349",
+     "title": "Time Needed to Receive Candy",
+     "titleSlug": "time-needed-to-receive-candy",
+     "timestamp": 1796486565
+    },
+    {
+     "id": "2201018865",
+     "title": "Count Dominant Elements",
+     "titleSlug": "count-dominant-elements",
+     "timestamp": 1795320440
+    },
+    {
+     "id": "2201018088",
+     "title": "Minimum Cost to Make All Array Elements Equal",
+     "titleSlug": "minimum-cost-to-make-all-array-elements-equal",
+     "timestamp": 1795320341
+    },
+    {
+     "id": "2201017467",
+     "title": "Earliest Signal Activation Times",
+     "titleSlug": "earliest-signal-activation-times",
+     "timestamp": 1795320273
+    },
+    {
+     "id": "2201016106",
+     "title": "Minimum Cost to Delete Array",
+     "titleSlug": "minimum-cost-to-delete-array",
+     "timestamp": 1795320135
+    },
+    {
+     "id": "2200687637",
+     "title": "Minimum Range After Sum Operations",
+     "titleSlug": "minimum-range-after-sum-operations",
+     "timestamp": 1795277383
+    }
+   ],
+   "trackingSince": 1795277383,
+   "calendar": {
+    "1767398400": 3,
+    "1767484800": 2,
+    "1769299200": 5,
+    "1769817600": 6,
+    "1769904000": 3,
+    "1771027200": 1,
+    "1771113600": 2,
+    "1772323200": 4,
+    "1773446400": 1,
+    "1773532800": 7,
+    "1774137600": 4,
+    "1776556800": 2,
+    "1777161600": 3,
+    "1777766400": 3,
+    "1777852800": 1,
+    "1778284800": 1,
+    "1778371200": 3,
+    "1778803200": 1,
+    "1778976000": 3,
+    "1782604800": 2,
+    "1783123200": 2,
+    "1783209600": 2,
+    "1783814400": 3,
+    "1784332800": 3,
+    "1784419200": 2,
+    "1784505600": 2,
+    "1785024000": 3,
+    "1785542400": 4,
+    "1785628800": 4,
+    "1786752000": 2,
+    "1786838400": 1,
+    "1787443200": 1,
+    "1787961600": 2,
+    "1788048000": 2,
+    "1788652800": 3,
+    "1789171200": 3,
+    "1789257600": 2,
+    "1789862400": 6,
+    "1790380800": 2,
+    "1791072000": 3,
+    "1792800000": 5,
+    "1792886400": 3,
+    "1793491200": 3,
+    "1794009600": 4,
+    "1794700800": 3,
+    "1794873600": 3,
+    "1795219200": 1,
+    "1795305600": 4,
+    "1796428800": 5,
+    "1796515200": 3,
+    "1797120000": 3,
+    "1797638400": 2,
+    "1797724800": 2,
+    "1797811200": 2
+   },
+   "lcStreak": 3,
+   "totalActiveDays": 54,
+   "totals": {
+    "All": 723,
+    "Easy": 129,
+    "Medium": 436,
+    "Hard": 158
+   },
+   "error": null
+  }
+ }
+}
