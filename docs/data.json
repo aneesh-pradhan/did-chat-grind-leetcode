@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-21T20:02:22.461Z",
+ "syncedAt": "2026-12-22T01:44:44.772Z",
  "dailyGoal": 2,
  "timezone": "America/Los_Angeles",
  "friends": [
@@ -237,14 +237,23 @@
    "error": null
   },
   "jhanvi_ai": {
-   "solves": [],
+   "solves": [
+    {
+     "id": "2222133589",
+     "title": "Two Sum",
+     "titleSlug": "two-sum",
+     "timestamp": 1797883727
+    }
+   ],
    "trackingSince": 1797880068,
-   "calendar": {},
-   "lcStreak": 0,
-   "totalActiveDays": 0,
+   "calendar": {
+    "1797811200": 1
+   },
+   "lcStreak": 1,
+   "totalActiveDays": 1,
    "totals": {
-    "All": 0,
-    "Easy": 0,
+    "All": 1,
+    "Easy": 1,
     "Medium": 0,
     "Hard": 0
    },
